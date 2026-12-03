@@ -13,7 +13,7 @@ the plugin does to the sidebar.
 ## How it's wired up
 
 ```html
-<script src="https://unpkg.com/docsify/lib/docsify.min.js"></script>
+<script src="https://unpkg.com/docsify@5/dist/docsify.min.js"></script>
 <script src="../index.js"></script>
 ```
 
